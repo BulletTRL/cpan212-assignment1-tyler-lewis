@@ -96,4 +96,4 @@ Weather data by [Open-Meteo.com](https://open-meteo.com/). Open-Meteo is free fo
 
 ## AI use
 
-TODO (you): each AI tool you used and what for, or "No AI tools used."
+AI used in the research process with googles auto AI.
